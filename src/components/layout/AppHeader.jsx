@@ -2,34 +2,38 @@ import { Menu, Search, Bell } from 'lucide-react';
 
 export default function AppHeader({ toggleSidebar }) {
   return (
-    <header className="h-16 bg-navy-800 border-b border-navy-700 flex items-center justify-between px-6 shrink-0 z-10">
+    <header className="h-16 bg-surface border-b border-border flex items-center justify-between px-6 shrink-0 z-10 font-sans shadow-sm">
+      
       <div className="flex items-center gap-4">
         <button 
           onClick={toggleSidebar}
-          className="p-2 text-slate-400 hover:text-white hover:bg-navy-700 rounded-md transition-colors"
+          className="p-2 text-text-muted hover:text-text-main hover:bg-background rounded-md transition-colors"
           aria-label="Toggle Sidebar"
         >
           <Menu size={20} />
         </button>
-        <div className="hidden sm:flex items-center text-sm text-slate-400">
-          <span className="hover:text-slate-200 cursor-pointer">Operations</span>
+        
+        <div className="hidden sm:flex items-center text-sm text-text-muted">
+          <span className="hover:text-text-main cursor-pointer transition-colors">Operations</span>
           <span className="mx-2">/</span>
-          <span className="text-slate-100 font-medium">Overview</span>
+          <span className="text-text-main font-medium">Overview</span>
         </div>
       </div>
 
       <div className="flex items-center gap-4">
         <div className="relative hidden md:block">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-500" size={16} />
+          <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-text-muted" size={16} />
           <input 
             type="text" 
             placeholder="Search terminals..." 
-            className="bg-navy-900 border border-navy-700 text-sm rounded-md pl-9 pr-4 py-1.5 focus:outline-none focus:border-brand-500 text-slate-200 w-64 transition-colors"
+            className="bg-background border border-border text-sm rounded-md pl-9 pr-4 py-1.5 focus:outline-none focus:ring-2 focus:ring-brand/20 focus:border-brand text-text-main w-64 transition-all"
           />
         </div>
-        <button className="relative p-2 text-slate-400 hover:text-white hover:bg-navy-700 rounded-md transition-colors">
+        
+        <button className="relative p-2 text-text-muted hover:text-text-main hover:bg-background rounded-md transition-colors">
           <Bell size={20} />
-          <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-status-offline rounded-full border border-navy-800"></span>
+          {/* Notification dot uses the accent color */}
+          <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-accent rounded-full border border-surface"></span>
         </button>
       </div>
     </header>

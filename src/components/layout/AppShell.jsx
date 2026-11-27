@@ -7,7 +7,7 @@ export default function AppShell() {
   const [sidebarOpen, setSidebarOpen] = useState(true);
 
   return (
-    <div className="flex h-screen bg-navy-900 overflow-hidden">
+    <div className="flex h-screen bg-background overflow-hidden">
       <AppSidebar isOpen={sidebarOpen} setIsOpen={setSidebarOpen} />
       <div className="flex flex-col flex-1 overflow-hidden">
         <AppHeader toggleSidebar={() => setSidebarOpen(!sidebarOpen)} />

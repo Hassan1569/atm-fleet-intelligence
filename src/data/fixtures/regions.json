@@ -1,0 +1,8 @@
+[
+  { "id": "REG-NE", "name": "Northeast" },
+  { "id": "REG-MW", "name": "Midwest" },
+  { "id": "REG-S", "name": "South" },
+  { "id": "REG-W", "name": "West" },
+  { "id": "REG-SW", "name": "Southwest" },
+  { "id": "REG-SE", "name": "Southeast" }
+]

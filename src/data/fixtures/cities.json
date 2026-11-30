@@ -1,0 +1,11 @@
+[
+  { "id": "CTY-NYC", "name": "New York", "regionId": "REG-NE" },
+  { "id": "CTY-CHI", "name": "Chicago", "regionId": "REG-MW" },
+  { "id": "CTY-LA", "name": "Los Angeles", "regionId": "REG-W" },
+  { "id": "CTY-HOU", "name": "Houston", "regionId": "REG-S" },
+  { "id": "CTY-PHX", "name": "Phoenix", "regionId": "REG-SW" },
+  { "id": "CTY-DEN", "name": "Denver", "regionId": "REG-MW" },
+  { "id": "CTY-SEA", "name": "Seattle", "regionId": "REG-W" },
+  { "id": "CTY-MIA", "name": "Miami", "regionId": "REG-SE" },
+  { "id": "CTY-BOS", "name": "Boston", "regionId": "REG-NE" }
+]

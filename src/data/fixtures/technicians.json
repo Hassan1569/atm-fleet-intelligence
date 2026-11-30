@@ -1,0 +1,5 @@
+[
+  { "id": "TECH-01", "name": "Alex Mercer", "region": "REG-NE" },
+  { "id": "TECH-02", "name": "Sarah Connor", "region": "REG-W" },
+  { "id": "TECH-03", "name": "John Doe", "region": "REG-MW" }
+]

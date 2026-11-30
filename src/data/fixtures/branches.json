@@ -1,0 +1,18 @@
+[
+  { "id": "BR-101", "name": "Manhattan Main", "cityId": "CTY-NYC", "regionId": "REG-NE", "bankId": "BNK-01" },
+  { "id": "BR-105", "name": "Grand Central", "cityId": "CTY-NYC", "regionId": "REG-NE", "bankId": "BNK-01" },
+  { "id": "BR-201", "name": "Chicago Loop", "cityId": "CTY-CHI", "regionId": "REG-MW", "bankId": "BNK-01" },
+  { "id": "BR-205", "name": "O'Hare Airport", "cityId": "CTY-CHI", "regionId": "REG-MW", "bankId": "BNK-01" },
+  { "id": "BR-301", "name": "Hollywood", "cityId": "CTY-LA", "regionId": "REG-W", "bankId": "BNK-02" },
+  { "id": "BR-305", "name": "LAX Airport", "cityId": "CTY-LA", "regionId": "REG-W", "bankId": "BNK-02" },
+  { "id": "BR-401", "name": "Houston Galleria", "cityId": "CTY-HOU", "regionId": "REG-S", "bankId": "BNK-02" },
+  { "id": "BR-501", "name": "Scottsdale", "cityId": "CTY-PHX", "regionId": "REG-SW", "bankId": "BNK-03" },
+  { "id": "BR-505", "name": "Tempe", "cityId": "CTY-PHX", "regionId": "REG-SW", "bankId": "BNK-03" },
+  { "id": "BR-601", "name": "Denver Union", "cityId": "CTY-DEN", "regionId": "REG-MW", "bankId": "BNK-03" },
+  { "id": "BR-701", "name": "Pike Place", "cityId": "CTY-SEA", "regionId": "REG-W", "bankId": "BNK-04" },
+  { "id": "BR-705", "name": "Bellevue", "cityId": "CTY-SEA", "regionId": "REG-W", "bankId": "BNK-04" },
+  { "id": "BR-801", "name": "Miami Beach", "cityId": "CTY-MIA", "regionId": "REG-SE", "bankId": "BNK-04" },
+  { "id": "BR-805", "name": "Brickell", "cityId": "CTY-MIA", "regionId": "REG-SE", "bankId": "BNK-04" },
+  { "id": "BR-901", "name": "Boston Commons", "cityId": "CTY-BOS", "regionId": "REG-NE", "bankId": "BNK-05" },
+  { "id": "BR-905", "name": "Harvard Square", "cityId": "CTY-BOS", "regionId": "REG-NE", "bankId": "BNK-05" }
+]

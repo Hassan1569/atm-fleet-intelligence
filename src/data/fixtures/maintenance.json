@@ -1,0 +1,4 @@
+[
+  { "id": "MNT-001", "deviceId": "DEV-1005", "type": "planned", "status": "in_progress", "technicianId": "TECH-03", "scheduledDate": "2026-11-30T07:00:00Z", "description": "Quarterly preventative maintenance.", "notes": "Replaced rollers in dispenser." },
+  { "id": "MNT-002", "deviceId": "DEV-1016", "type": "emergency", "status": "scheduled", "technicianId": "TECH-02", "scheduledDate": "2026-12-01T09:00:00Z", "description": "Screen replacement required.", "notes": "" }
+]

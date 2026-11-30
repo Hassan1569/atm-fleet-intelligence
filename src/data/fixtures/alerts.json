@@ -1,0 +1,5 @@
+[
+  { "id": "ALT-001", "deviceId": "DEV-1002", "type": "critical", "message": "Device offline", "isRead": false, "createdAt": "2026-11-30T08:15:00Z" },
+  { "id": "ALT-002", "deviceId": "DEV-1008", "type": "warning", "message": "Heartbeat delayed by 15 minutes", "isRead": false, "createdAt": "2026-11-30T06:00:00Z" },
+  { "id": "ALT-003", "deviceId": "DEV-1005", "type": "info", "message": "Maintenance started", "isRead": true, "createdAt": "2026-11-30T07:00:00Z" }
+]

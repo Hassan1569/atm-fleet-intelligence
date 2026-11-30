@@ -1,0 +1,6 @@
+[
+  { "id": "INC-001", "deviceId": "DEV-1002", "title": "Terminal Offline", "description": "Device not responding to pings.", "faultCode": "ERR-NET-01", "severity": "critical", "status": "open", "assignedTo": "TECH-01", "createdAt": "2026-11-30T08:20:00Z", "updatedAt": "2026-11-30T08:20:00Z" },
+  { "id": "INC-002", "deviceId": "DEV-1008", "title": "Cash Dispenser Jam", "description": "Dispenser jammed in tray 2.", "faultCode": "ERR-HW-04", "severity": "high", "status": "investigating", "assignedTo": "TECH-02", "createdAt": "2026-11-30T06:10:00Z", "updatedAt": "2026-11-30T07:30:00Z" },
+  { "id": "INC-003", "deviceId": "DEV-1003", "title": "Low Cash Warning", "description": "Cash cassette 1 is below 10%.", "faultCode": "ERR-CSH-02", "severity": "medium", "status": "assigned", "assignedTo": "TECH-01", "createdAt": "2026-11-30T09:00:00Z", "updatedAt": "2026-11-30T09:15:00Z" },
+  { "id": "INC-004", "deviceId": "DEV-1009", "title": "Receipt Printer Error", "description": "Paper jam in receipt printer.", "faultCode": "ERR-PRN-01", "severity": "low", "status": "open", "assignedTo": null, "createdAt": "2026-11-30T09:35:00Z", "updatedAt": "2026-11-30T09:35:00Z" }
+]

@@ -32,3 +32,20 @@ export const getDeviceById = async (id) => {
   const branch = branches.find(b => b.id === device.branchId);
   return mockRequest({ ...device, branchName: branch ? branch.name : 'Unknown Branch' });
 };
+
+export const createDevice = async (deviceData) => {
+  const devices = getLocalData('mock_devices', devicesData);
+  
+  const newDevice = {
+    ...deviceData,
+    id: `DEV-${Math.floor(Math.random() * 9000) + 1000}`, // Fake ID generator
+    lastHeartbeat: new Date().toISOString(),
+    maintenanceStatus: 'none',
+    installationDate: new Date().toISOString().split('T')[0]
+  };
+
+  const updatedDevices = [newDevice, ...devices];
+  localStorage.setItem('mock_devices', JSON.stringify(updatedDevices));
+  
+  return mockRequest(newDevice);
+};

@@ -8,6 +8,9 @@ import AnalyticsPage from '../features/analytics/AnalyticsPage';
 import AuditLogPage from '../features/audit/AuditLogPage';
 import SettingsPage from '../features/settings/SettingsPage';
 import NotFoundPage from '../features/misc/NotFoundPage';
+import MonitoringPage from '../features/monitoring/MonitoringPage';
+
+
 
 export const routes = [
   { path: '/', element: <DashboardPage />, label: 'Dashboard' },
@@ -20,4 +23,5 @@ export const routes = [
   { path: '/audit', element: <AuditLogPage />, label: 'Audit Logs' },
   { path: '/settings', element: <SettingsPage />, label: 'Settings' },
   { path: '*', element: <NotFoundPage />, label: 'Not Found' },
+  { path: '/monitoring', element: <MonitoringPage />, label: 'Live Monitoring' },
 ];

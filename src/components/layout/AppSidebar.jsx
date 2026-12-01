@@ -3,6 +3,7 @@ import {
   LayoutDashboard, HardDrive, AlertTriangle, Wrench, 
   Bell, BarChart3, FileText, Settings 
 } from 'lucide-react';
+import { Activity } from 'lucide-react';
 
 const navItems = [
   { path: '/', label: 'Dashboard', icon: LayoutDashboard },
@@ -13,6 +14,7 @@ const navItems = [
   { path: '/analytics', label: 'Analytics', icon: BarChart3 },
   { path: '/audit', label: 'Audit Logs', icon: FileText },
   { path: '/settings', label: 'Settings', icon: Settings },
+  { path: '/monitoring', label: 'Live Monitoring', icon: Activity },
 ];
 
 export default function AppSidebar({ isOpen }) {

@@ -49,3 +49,16 @@ export const createDevice = async (deviceData) => {
   
   return mockRequest(newDevice);
 };
+
+
+export const updateDevice = async (id, updates) => {
+  const devices = getLocalData('mock_devices', devicesData);
+  const index = devices.findIndex(d => d.id === id);
+  
+  if (index === -1) return mockRequest(null);
+
+  devices[index] = { ...devices[index], ...updates };
+  localStorage.setItem('mock_devices', JSON.stringify(devices));
+  
+  return mockRequest(devices[index]);
+};
